@@ -1,0 +1,1 @@
+Welcome to the Extra vanilla docs.
