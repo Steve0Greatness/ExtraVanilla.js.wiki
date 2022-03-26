@@ -3,6 +3,7 @@ Welcome to the Extra vanilla docs.
 # Why am I getting a warning in my console?
 If you're getting the warning:
 > You're using an older version of Extra Vanilla, please update if you'd like the new features. If you're using a CDN, it may take a while for it to update.
+
 Then that means that a new update is out, and it's time to reinstall Extra Vanilla on your website.  
 If you're using a Content Delivery Network, then it might take a bit to update.
 
