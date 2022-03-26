@@ -2,9 +2,19 @@
 `ArrayRange(start, end, increment)`  
 Creates an array going from `start` to `end` incrementing `increment` every element.
 
-# Object Keys
+# Object
+
+## Object Keys
 `JSON.keys(object)`  
-Just an easier way to access `Object.keys(object)`(not added by Extra Vanilla).
+Just an easier way to access `Object.keys(object)`.
+
+## Object Values
+`JSON.values(object)`  
+Just an easier way to use `Object.values(object)`.
+
+## Keys Are
+`Object.keysare(object, keys: Array)` `JSON.keysare(object, keys: Array)` `Object.prototype.keysare(keys: Array)`  
+Tells you if the keys are the keys defined in the `keys` array.
 
 # Notifications
 `Notify(body, title, icon, link to open*, vibrate**, time 'til closing***)`  
