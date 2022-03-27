@@ -40,3 +40,15 @@ Gets a random element of the array
 ## toString
 `Object.prototype.toString()`  
 Does what it should instead of returning `[objectObject]`.
+
+## Keys
+`Object.prototype.keys()`  
+Returns the keys of the object.
+
+### Keys Are
+`Object.prototype.keysare(keys: Array)`  
+Checks if the keys in the `keys` array are the only keys in the object.
+
+## Values
+`Object.prototype.values()`  
+Returns a list of all values in the object.
