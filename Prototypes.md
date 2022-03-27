@@ -1,5 +1,3 @@
-Read up on prototypes on [W3 Schools](https://www.w3schools.com/js/js_object_prototypes.asp).  
-
 # Number
 ## Is Even
 `Number.prototype.isEven(check if odd*)`  
